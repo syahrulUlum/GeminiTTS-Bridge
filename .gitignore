@@ -1,0 +1,6 @@
+.env
+.superpowers/
+docs/
+test.mjs
+*.wav
+output/
